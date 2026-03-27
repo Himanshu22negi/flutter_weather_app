@@ -153,7 +153,7 @@ class _WeatherScreenState extends State<WeatherScreen> {
                   height: 120,
                   child: ListView.builder(
                     scrollDirection: Axis.horizontal,
-                    itemCount: data['list'].length,
+                    itemCount: 5,
                     itemBuilder: (context, index) {
                       final hourlyForecast = data['list'][index + 1];
                       final hourlysky = hourlyForecast['weather'][0]['main'];
